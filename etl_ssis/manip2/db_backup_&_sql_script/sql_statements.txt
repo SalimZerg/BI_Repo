@@ -1,0 +1,30 @@
+use rh
+go
+
+select * from DEPT ;
+
+select * from STG_DEPT ;
+
+insert into DEPT values (41,'newName','newName');
+
+update DEPT 
+set DNAME = 'NEW' ;
+
+====================================================
+use Northwind
+go
+
+select * from Customers ;
+
+delete from Customers where CustomerID = 'Z1nw' ;
+
+insert into Customers values (
+'Z1nw',	'NwCp' ,'NwCn',	'NwCt', 'New Address' ,'Rg1','Pc1','NwCty',	'NwCntry' ,'0000' , '0000'
+	);
+
+update  Customers
+SET Address = 'New Address2' 
+WHERE CustomerID = 'Z1nw' ;
+
+
+===================================================

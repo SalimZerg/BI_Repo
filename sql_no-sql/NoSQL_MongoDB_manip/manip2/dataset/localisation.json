@@ -1,0 +1,33 @@
+[
+{
+        "ville": "Sarnia, ON",
+		"Province": "Ontario",
+        "pays": "Canada"
+           
+    },
+{
+        "ville": "Edmonton, AB",
+        "Province": "Alberta",
+        "pays": "Canada"
+           
+    },
+{
+        "ville": "Winnipeg, MB",
+        "Province": "Manitoba",
+        "pays": "Canada"
+           
+    },
+{
+        "ville": "Greater Boston, MA",
+        "Province": "Massachusetts",
+        "pays": "USA"
+           
+    },
+	
+{
+        "ville": "Montreal, QC",
+        "Province": "Quebec",
+        "pays": "Canada"
+           
+    }	
+]	
